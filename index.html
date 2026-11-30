@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Marson 的个人空间：保持好奇，持续学习，不断改变。">
+  <title>Marson — Stay Curious. Keep Evolving.</title>
+  <style>
+    :root{--bg:#f5f7fb;--paper:#fff;--ink:#172033;--muted:#687386;--line:#e5eaf1;--blue:#5278bd;--navy:#101827;--soft:#eaf0fa}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:1.12rem}.brand span{color:var(--blue)}
+    nav{display:flex;gap:26px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--blue)}
+    .hero{margin:26px auto 54px;background:linear-gradient(130deg,#111c2e 0%,#1b2b45 65%,#263e60 100%);border-radius:26px;padding:clamp(34px,7vw,76px);color:#fff;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff18;border-radius:50%;right:-95px;top:-130px;box-shadow:0 0 0 36px #ffffff08,0 0 0 72px #ffffff05}
+    .eyebrow{color:#b8c9e6;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.08;letter-spacing:-.055em;margin:18px 0 14px;max-width:760px}.hero h1 span{color:#9db8e6}.hero p{color:#d2dced;max-width:620px;font-size:1.08rem;margin:0}.hero .cn{margin-top:25px;color:#fff;font-size:1.18rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;padding:10px 17px;border-radius:999px;font-size:.9rem;font-weight:650}.btn.primary{background:#fff;color:#15223a}.btn.ghost{border:1px solid #ffffff55;color:#fff}
+    section{margin:0 auto 58px}.section-head{margin-bottom:22px}.kicker{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:1.8rem;letter-spacing:-.035em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+    .about{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,4vw,38px)}.about p{margin:0;color:#465267;font-size:1.04rem;max-width:850px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.interest{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:175px;transition:transform .2s,border-color .2s}.interest:hover{transform:translateY(-4px);border-color:#b7c9e5}.symbol{font-size:1.45rem}.interest h3{margin:12px 0 4px;font-size:1.05rem}.interest p{margin:0;color:var(--muted);font-size:.9rem}
+    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.value{padding:23px;border-left:2px solid #9bb4dc;background:linear-gradient(90deg,#edf2fa,transparent);border-radius:0 14px 14px 0}.value h3{margin:0 0 5px;font-size:1rem}.value p{margin:0;color:var(--muted);font-size:.9rem}
+    .quote{background:#e9eef7;border-radius:20px;padding:30px;text-align:center}.quote p{font-size:clamp(1.3rem,3vw,2rem);font-weight:750;letter-spacing:-.035em;margin:0}.quote span{display:block;color:var(--muted);margin-top:8px;font-size:.9rem}
+    footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{gap:13px;font-size:.82rem}.grid{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr}.hero{margin-top:12px}}
+    @media(max-width:440px){.wrap{width:min(100% - 28px,1080px)}header{height:66px}nav a:nth-child(2){display:none}.grid{gap:10px}.interest{padding:17px;min-height:160px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top">MARSON<span>.</span></a>
+    <nav aria-label="主导航"><a href="#about">关于</a><a href="#interests">兴趣</a><a href="#values">信念</a></nav>
+  </header>
+  <main id="top" class="wrap">
+    <div class="hero">
+      <div class="eyebrow">A personal space · Since 2026</div>
+      <h1>Stay Curious.<br><span>Keep Evolving.</span></h1>
+      <p>保持好奇，持续学习，不断改变。</p>
+      <p class="cn">你好，我是 Marson。</p>
+      <div class="actions"><a class="btn primary" href="#about">认识我</a><a class="btn ghost" href="#interests">探索我的兴趣 ↓</a></div>
+    </div>
+    <section id="about">
+      <div class="section-head"><div class="kicker">01 / About</div><h2>关于我</h2><p>始终对世界抱有好奇心。</p></div>
+      <div class="about"><p>我热爱阅读，尤其偏爱科技、哲学与历史。喜欢在知识中寻找新的视角，也喜欢《三国志》这类策略单机游戏，在复杂局势中思考选择、布局与变化。我乐于探索新事物，乐于学习新东西，也乐于改变自己。对我而言，成长不是抵达某个终点，而是持续更新认知、拓展边界的过程。</p></div>
+    </section>
+    <section id="interests">
+      <div class="section-head"><div class="kicker">02 / Interests</div><h2>兴趣与探索</h2><p>不同领域的知识，常常能带来意想不到的连接。</p></div>
+      <div class="grid">
+        <article class="interest"><div class="symbol">⌘</div><h3>科技</h3><p>关注技术演进，以及它如何改变世界与生活。</p></article>
+        <article class="interest"><div class="symbol">◇</div><h3>哲学</h3><p>追问事物背后的原因，思考人生与认知。</p></article>
+        <article class="interest"><div class="symbol">⌛</div><h3>历史</h3><p>从过去的选择与兴衰中理解当下。</p></article>
+        <article class="interest"><div class="symbol">♟</div><h3>策略游戏</h3><p>喜欢《三国志》等策略单机游戏，享受谋划与决策。</p></article>
+      </div>
+    </section>
+    <section id="values">
+      <div class="section-head"><div class="kicker">03 / Principles</div><h2>我所相信的</h2><p>让好奇心成为习惯，让改变成为能力。</p></div>
+      <div class="values">
+        <article class="value"><h3>保持好奇</h3><p>主动探索未知，不轻易给世界设限。</p></article>
+        <article class="value"><h3>持续学习</h3><p>不断吸收新知识，更新自己的理解。</p></article>
+        <article class="value"><h3>乐于改变</h3><p>接受新的可能，也愿意重新认识自己。</p></article>
+      </div>
+    </section>
+    <div class="quote"><p>Never Stop Exploring.</p><span>永远保持好奇，永远走在成长的路上。</span></div>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Marson</span><span>Built with curiosity.</span></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
