@@ -19,17 +19,17 @@
     section{margin:0 auto 58px}.section-head{margin-bottom:22px}.kicker{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:1.8rem;letter-spacing:-.035em;margin:5px 0}.section-head p{color:var(--muted);margin:0}
     .about{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,4vw,38px)}.about p{margin:0;color:#465267;font-size:1.04rem;max-width:850px}
     .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.interest{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:0;overflow:hidden;min-height:0;transition:transform .25s,box-shadow .25s,border-color .25s}.interest:hover{transform:translateY(-5px);border-color:#b7c9e5;box-shadow:0 18px 38px #14233b16}.interest img{display:block;width:100%;height:230px;object-fit:cover;transition:transform .5s}.interest:hover img{transform:scale(1.035)}.interest .copy{padding:20px 22px 23px}.interest h3{margin:0 0 5px;font-size:1.08rem}.interest p{margin:0;color:var(--muted);font-size:.92rem}.photo-note{font-size:.76rem;color:var(--muted);margin-top:13px}.photo-note a{text-decoration:underline;text-underline-offset:3px}
-    .values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.value{padding:23px;border-left:2px solid #9bb4dc;background:linear-gradient(90deg,#edf2fa,transparent);border-radius:0 14px 14px 0}.value h3{margin:0 0 5px;font-size:1rem}.value p{margin:0;color:var(--muted);font-size:.9rem}
+    .book-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}.book-tabs{display:flex;gap:8px;flex-wrap:wrap}.book-tabs span{font-size:.78rem;padding:6px 11px;border-radius:999px;background:#eaf0fa;color:#425a7d}.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.book-card{display:flex;gap:15px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:16px;min-height:154px;transition:transform .2s,box-shadow .2s}.book-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #14233b12}.book-cover{width:78px;min-width:78px;height:112px;border-radius:5px 9px 9px 5px;display:flex;flex-direction:column;justify-content:space-between;padding:10px;color:#fff;box-shadow:4px 5px 10px #17203325;position:relative;overflow:hidden}.book-cover:after{content:"";position:absolute;inset:0 auto 0 5px;width:1px;background:#ffffff55}.book-cover small{font-size:.57rem;letter-spacing:.13em;opacity:.85}.book-cover b{font-size:.95rem;line-height:1.35;position:relative;z-index:1}.book-cover em{font-size:.58rem;font-style:normal;opacity:.85}.cover-tech{background:linear-gradient(145deg,#123f68,#2689a5)}.cover-philo{background:linear-gradient(145deg,#3c345d,#9b789f)}.cover-history{background:linear-gradient(145deg,#6b3528,#c08b52)}.cover-classic{background:linear-gradient(145deg,#263d35,#718b68)}.cover-world{background:linear-gradient(145deg,#273c56,#8a9eaf)}.book-info h3{font-size:.98rem;line-height:1.4;margin:0 0 4px}.book-info .author{font-size:.78rem;color:var(--muted);margin:0 0 8px}.book-info .why{font-size:.8rem;color:#536075;line-height:1.55;margin:0}.book-status{display:inline-block;margin-top:8px;font-size:.67rem;color:#476a9d;background:#edf3fb;padding:3px 7px;border-radius:999px}.read-empty{background:var(--paper);border:1px dashed #b9c7db;border-radius:17px;padding:22px 24px;color:var(--muted);font-size:.92rem}.read-empty strong{color:var(--ink);display:block;margin-bottom:4px}.read-empty p{margin:0}.book-footnote{color:var(--muted);font-size:.78rem;margin-top:13px}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.value{padding:23px;border-left:2px solid #9bb4dc;background:linear-gradient(90deg,#edf2fa,transparent);border-radius:0 14px 14px 0}.value h3{margin:0 0 5px;font-size:1rem}.value p{margin:0;color:var(--muted);font-size:.9rem}
     .quote{background:#e9eef7;border-radius:20px;padding:30px;text-align:center}.quote p{font-size:clamp(1.3rem,3vw,2rem);font-weight:750;letter-spacing:-.035em;margin:0}.quote span{display:block;color:var(--muted);margin-top:8px;font-size:.9rem}
     footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:760px){nav{gap:13px;font-size:.82rem}.grid{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr}.hero{margin-top:12px}}
-    @media(max-width:440px){.wrap{width:min(100% - 28px,1080px)}header{height:66px}nav a:nth-child(2){display:none}.grid{gap:10px}.interest{padding:17px;min-height:160px}}
+    @media(max-width:760px){nav{gap:13px;font-size:.82rem}.grid{grid-template-columns:repeat(2,1fr)}.book-grid{grid-template-columns:repeat(2,1fr)}.values{grid-template-columns:1fr}.hero{margin-top:12px}}
+    @media(max-width:440px){.wrap{width:min(100% - 28px,1080px)}header{height:66px}nav{gap:10px;font-size:.76rem}.grid{gap:10px}.book-grid{grid-template-columns:1fr}.interest{padding:0;min-height:0}.interest img{height:190px}.book-card{min-height:138px}}
   </style>
 </head>
 <body>
   <header class="wrap">
     <a class="brand" href="#top">MARSON<span>.</span></a>
-    <nav aria-label="主导航"><a href="#about">关于</a><a href="#interests">兴趣</a><a href="#values">信念</a></nav>
+    <nav aria-label="主导航"><a href="#about">关于</a><a href="#interests">兴趣</a><a href="#reading">书单</a><a href="#values">信念</a></nav>
   </header>
   <main id="top" class="wrap">
     <div class="hero">
@@ -48,13 +48,31 @@
       <div class="grid">
         <article class="interest"><img src="https://i.dell.com/is/image/DellContent/content/dam/documents-and-videos/dv2/pan-dell/en/customer-stories/sns-network/shared-assets/lifestyle/sns-network-blue-and-black-abstract-1200x630.png?fmt=png-alpha&hei=630&wid=1200" alt="蓝色数字网络与未来科技视觉" loading="lazy"><div class="copy"><h3>科技与未来</h3><p>关注技术演进，以及它如何改变世界与生活。</p></div></article>
         <article class="interest"><img src="https://www.parvizdehghani.com/dark-atmospheric-classical-library-interior-with-f.jpg" alt="暖光中的古典书房、书籍与雕像" loading="lazy"><div class="copy"><h3>哲学与阅读</h3><p>在书籍与思想中寻找新的视角，思考人生与认知。</p></div></article>
-        <article class="interest"><img src="https://chine-ancienne.fr/images/2000x1300/trois-royaumes.jpg" alt="三国时代古战场与军队" loading="lazy"><div class="copy"><h3>历史与三国</h3><p>从历史的选择与兴衰中理解当下，也享受策略布局的乐趣。</p></div></article>
+        <article class="interest"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Eastern_Han-Three_Kingdoms_Battle_Painting_b.jpg/1280px-Eastern_Han-Three_Kingdoms_Battle_Painting_b.jpg" alt="许昌博物馆收藏的东汉至三国时期战争场景绘画" loading="lazy"><div class="copy"><h3>历史与三国</h3><p>从历史的选择与兴衰中理解当下，也享受策略布局的乐趣。</p></div></article>
         <article class="interest"><img src="https://images.unsplash.com/photo-1677132537789-7df7e19efac0?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000" alt="日出时分通向远方山脊的道路" loading="lazy"><div class="copy"><h3>探索与成长</h3><p>保持好奇，乐于学习新事物，也愿意不断改变自己。</p></div></article>
       </div>
-      <p class="photo-note">图片来源：<a href="https://www.dell.com/" target="_blank" rel="noopener">Dell</a> · <a href="https://parvizdehghani.com/" target="_blank" rel="noopener">Parviz Dehghani</a> · <a href="https://chine-ancienne.fr/trois-royaumes/" target="_blank" rel="noopener">Chine Ancienne</a> · <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>
+      <p class="photo-note">图片来源：<a href="https://www.dell.com/" target="_blank" rel="noopener">Dell</a> · <a href="https://parvizdehghani.com/" target="_blank" rel="noopener">Parviz Dehghani</a> · <a href="https://commons.wikimedia.org/wiki/File:Eastern_Han-Three_Kingdoms_Battle_Painting_b.jpg" target="_blank" rel="noopener">Wikimedia Commons（CC0）</a> · <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>
+    </section>
+
+    <section id="reading">
+      <div class="section-head"><div class="kicker">03 / Reading Journal</div><h2>我的阅读书单</h2><p>记录读过的书，也收藏值得推荐给自己的下一本书。</p></div>
+      <div class="book-intro">
+        <div class="book-tabs"><span>科技</span><span>哲学</span><span>历史</span><span>思想与文明</span></div>
+      </div>
+      <div class="read-empty"><strong>已读书籍 · 阅读记录</strong><p>这里将持续记录我读过的书、阅读时间与读后感。目前还没有录入具体书目，等我补充书名后，就可以逐本整理成个人阅读档案。</p></div>
+      <div class="section-head" style="margin-top:28px"><div class="kicker">Recommended</div><h2 style="font-size:1.35rem">值得一读</h2><p>根据我对科技、哲学与历史的兴趣，先收藏的推荐书目。</p></div>
+      <div class="book-grid">
+        <article class="book-card"><div class="book-cover cover-tech"><small>TECHNOLOGY</small><b>浪潮<br>之巅</b><em>吴军</em></div><div class="book-info"><h3>《浪潮之巅》</h3><p class="author">吴军</p><p class="why">理解科技产业与技术变迁，观察创新如何塑造时代。</p><span class="book-status">科技 · 推荐阅读</span></div></article>
+        <article class="book-card"><div class="book-cover cover-philo"><small>PHILOSOPHY</small><b>苏菲的<br>世界</b><em>J. Gaarder</em></div><div class="book-info"><h3>《苏菲的世界》</h3><p class="author">乔斯坦·贾德</p><p class="why">以故事串联西方哲学脉络，适合重新打开思考之门。</p><span class="book-status">哲学 · 推荐阅读</span></div></article>
+        <article class="book-card"><div class="book-cover cover-history"><small>HISTORY</small><b>万历<br>十五年</b><em>黄仁宇</em></div><div class="book-info"><h3>《万历十五年》</h3><p class="author">黄仁宇</p><p class="why">从一个年份切入明代制度、人物与历史结构。</p><span class="book-status">历史 · 推荐阅读</span></div></article>
+        <article class="book-card"><div class="book-cover cover-classic"><small>CLASSICS</small><b>沉思录</b><em>Marcus Aurelius</em></div><div class="book-info"><h3>《沉思录》</h3><p class="author">马可·奥勒留</p><p class="why">关于自律、理性与如何面对生活的经典思考。</p><span class="book-status">哲学 · 推荐阅读</span></div></article>
+        <article class="book-card"><div class="book-cover cover-world"><small>HISTORY</small><b>枪炮、<br>病菌与<br>钢铁</b><em>J. Diamond</em></div><div class="book-info"><h3>《枪炮、病菌与钢铁》</h3><p class="author">贾雷德·戴蒙德</p><p class="why">从地理、环境与社会发展角度理解文明差异。</p><span class="book-status">历史 · 推荐阅读</span></div></article>
+        <article class="book-card"><div class="book-cover cover-philo"><small>HISTORY</small><b>史记</b><em>司马迁</em></div><div class="book-info"><h3>《史记》</h3><p class="author">司马迁</p><p class="why">在人物命运与历史叙事中，观察选择、权力与时代。</p><span class="book-status">历史 · 推荐阅读</span></div></article>
+      </div>
+      <p class="book-footnote">说明：上面是推荐阅读清单，不代表我已经读过。已读书目与读后感会在你提供书名后再逐步补充。</p>
     </section>
     <section id="values">
-      <div class="section-head"><div class="kicker">03 / Principles</div><h2>我所相信的</h2><p>让好奇心成为习惯，让改变成为能力。</p></div>
+      <div class="section-head"><div class="kicker">04 / Principles</div><h2>我所相信的</h2><p>让好奇心成为习惯，让改变成为能力。</p></div>
       <div class="values">
         <article class="value"><h3>保持好奇</h3><p>主动探索未知，不轻易给世界设限。</p></article>
         <article class="value"><h3>持续学习</h3><p>不断吸收新知识，更新自己的理解。</p></article>
